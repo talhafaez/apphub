@@ -1,0 +1,12 @@
+Package: apphub
+Version: 1.0.0
+Section: utils
+Priority: optional
+Architecture: all
+Depends: python3 (>= 3.10), python3-pyqt6, python3-psutil, python3-gi, apt, dpkg, policykit-1 | pkexec
+Maintainer: AppHub Team <apphub@example.org>
+Description: AppHub - Linux Application Launcher & Application Manager
+ AppHub is a PyQt6 desktop application manager for Debian-based Linux
+ distributions. It provides FreeDesktop application discovery and launching,
+ APT/DPKG package installation and removal, PolicyKit privilege escalation,
+ process monitoring, and safe leftover file cleanup.

@@ -1,0 +1,18 @@
+{
+  "appearance": {
+    "icon_size": 48,
+    "default_view": "grid",
+    "show_category_badge": true
+  },
+  "launcher": {
+    "start_on_dashboard": true,
+    "show_descriptions": true,
+    "show_hidden": false,
+    "enable_recent": true,
+    "enable_favorites": true
+  },
+  "system": {
+    "auto_refresh": false,
+    "refresh_interval_minutes": 15
+  }
+}

@@ -1,0 +1,11 @@
+[Desktop Entry]
+Type=Application
+Name=AppHub
+GenericName=Linux Application Manager
+Comment=Your Linux Applications, All in One Place.
+Exec=apphub
+Icon=apphub
+Terminal=false
+Categories=System;Utility;PackageManager;
+Keywords=launcher;applications;apt;dpkg;packages;
+StartupNotify=true
