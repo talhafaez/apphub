@@ -94,7 +94,7 @@ On Debian, Ubuntu, Linux Mint, or Kali Linux:
 
 ```bash
 sudo apt update
-sudo apt install -y python3 python3-pyqt6 python3-psutil python3-gi python3-pytest policykit-1
+sudo apt install -y python3 python3-pyqt6 python3-psutil python3-gi python3-pytest polkitd pkexec
 ```
 
 ## 7. Running from Source
