@@ -143,15 +143,3 @@ pytest -v
 # or
 python3 -m unittest discover -s tests -v
 ```
-
-## 11. Known Limitations
-
-- Package installation, removal, and updates target **Debian-based distributions** using APT/DPKG.
-- Snap and Flatpak packages are not managed by the APT/DPKG backend (though their `.desktop` entries are still discovered and launchable).
-- System-level leftover files in `/etc` or `/usr/local/share` are flagged as *Review Required* and are not deleted without root permissions.
-
-## 12. Future Improvements
-
-- Optional Flatpak / Snap backend plugins.
-- AppStream metadata integration for richer screenshots and ratings before installing.
-- Polkit `.policy` XML file for finer-grained action descriptions.
